@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Vilayat Aliev</title>
+  <meta name="description" content="Projects by Vilayat Aliev: transistor logic gates, an Hour of Code workshop and an autonomous LEGO EV3 robot, with YouTube demos.">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+          <a href="index.html" class="logo" aria-label="Vilayat Aliev, home">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><path class="shield" d="M16 2.5 4.5 6.8v8c0 7 4.6 12 11.5 14.7 6.9-2.7 11.5-7.7 11.5-14.7v-8z"/><path class="vee" d="M10.5 11.5 16 21.5l5.5-10"/><circle class="dot" cx="16" cy="8.6" r="1.3"/></svg>
+        <span class="logo-text">Vilayat <b>Aliev</b></span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span></span></button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Connect</a></li>
+      </ul>
+    </nav>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="page-head container">
+      <span class="eyebrow">My work</span>
+      <h1>Projects</h1>
+      <p>Three projects from my first-year course. Open the technical details on any card, or jump straight to the video.</p>
+    </section>
+
+    <section class="section container">
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="chip" data-filter="hardware" aria-pressed="false">Hardware</button>
+        <button type="button" class="chip" data-filter="teaching" aria-pressed="false">Teaching</button>
+        <button type="button" class="chip" data-filter="robotics" aria-pressed="false">Robotics</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card glow reveal" data-category="hardware">
+          <a class="card-media" href="https://youtu.be/-w7dpwZGpj0?si=PI6vJREPgGpbqfk0" target="_blank" rel="noopener noreferrer" aria-label="Watch the Project 1 demo on YouTube">
+            <img src="https://img.youtube.com/vi/-w7dpwZGpj0/hqdefault.jpg" alt="Thumbnail of the How Does Hardware Work? demo video" data-placeholder loading="lazy">
+            <span class="media-badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>Video demo</span>
+          </a>
+          <div class="card-body">
+            <h3>Project 1: How Does Hardware Work?</h3>
+            <p class="meta">MakerSpace B011</p>
+            <p>I built NOT, AND and OR gates from scratch on a breadboard to see how physical hardware computes Boolean logic. Pressing a button and watching an LED answer is a lot more convincing than a truth table.</p>
+            <div class="card-actions">
+              <a class="btn btn-yt" href="https://youtu.be/-w7dpwZGpj0?si=PI6vJREPgGpbqfk0" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>Watch Demo on YouTube</a>
+              <button type="button" class="btn btn-ghost expand-btn" aria-expanded="false" aria-controls="details-1">Technical details</button>
+            </div>
+            <div class="details" id="details-1">
+              <div>
+                <h4>What I built</h4>
+                <ul>
+                  <li>Three fundamental logic gates: NOT, AND and OR.</li>
+                  <li>Built and tested in MakerSpace B011.</li>
+                  <li>Inputs from push buttons, outputs shown on LEDs.</li>
+                </ul>
+                <h4>Parts</h4>
+                <ul>
+                  <li>PN2222 NPN transistors</li>
+                  <li>330&Omega; and 2k&Omega; resistors</li>
+                  <li>Push buttons, LEDs and a breadboard</li>
+                </ul>
+              </div>
+            </div>
+            <ul class="tags">
+              <li class="tag">Logic gates</li>
+              <li class="tag">PN2222</li>
+              <li class="tag">Breadboard</li>
+              <li class="tag">Boolean logic</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card glow reveal" data-category="teaching">
+          <a class="card-media" href="https://youtu.be/BkBThtW97sE?si=xix9cMCi4rQZyXv1" target="_blank" rel="noopener noreferrer" aria-label="Watch the Project 2 demo on YouTube">
+            <img src="https://img.youtube.com/vi/BkBThtW97sE/hqdefault.jpg" alt="Thumbnail of the Hour of Code workshop video" data-placeholder loading="lazy">
+            <span class="media-badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>Video demo</span>
+          </a>
+          <div class="card-body">
+            <h3>Project 2: Hour of Code (Hour of AI, Group 59)</h3>
+            <p class="meta">Secondary School No. 189&ndash;190</p>
+            <p>Our group organized and taught a hands-on coding workshop for school students. Explaining an idea in a way that makes it click for someone else taught me more than I expected.</p>
+            <div class="card-actions">
+              <a class="btn btn-yt" href="https://youtu.be/BkBThtW97sE?si=xix9cMCi4rQZyXv1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>Watch Demo on YouTube</a>
+              <button type="button" class="btn btn-ghost expand-btn" aria-expanded="false" aria-controls="details-2">Technical details</button>
+            </div>
+            <div class="details" id="details-2">
+              <div>
+                <h4>What we did</h4>
+                <ul>
+                  <li>Ran an interactive workshop using Microsoft MakeCode.</li>
+                  <li>Introduced algorithmic thinking and visual block programming.</li>
+                  <li>Represented ADA University at the school.</li>
+                  <li>Mentored students through hands-on coding exercises.</li>
+                </ul>
+              </div>
+            </div>
+            <ul class="tags">
+              <li class="tag">Microsoft MakeCode</li>
+              <li class="tag">Block programming</li>
+              <li class="tag">Mentoring</li>
+              <li class="tag">Algorithmic thinking</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card glow reveal" data-category="robotics">
+          <a class="card-media" href="https://youtu.be/_Mrjxoz2H_4?si=ZwcmvsxG52_j7ph_" target="_blank" rel="noopener noreferrer" aria-label="Watch the Project 3 demo on YouTube">
+            <img src="https://img.youtube.com/vi/_Mrjxoz2H_4/hqdefault.jpg" alt="Thumbnail of the autonomous EV3 robot video" data-placeholder loading="lazy">
+            <span class="media-badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>Video demo</span>
+          </a>
+          <div class="card-body">
+            <h3>Project 3: Autonomous Robotics (LEGO Mindstorms EV3, Group 59)</h3>
+            <p class="meta">Microsoft MakeCode, Blocks &amp; JavaScript</p>
+            <p>We built a line-following robot that finds its own way back when it loses the line. The sharp 90-degree corners were the hard part, and the recovery routine we wrote for them is what finally made it reliable.</p>
+            <div class="card-actions">
+              <a class="btn btn-yt" href="https://youtu.be/_Mrjxoz2H_4?si=ZwcmvsxG52_j7ph_" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>Watch Demo on YouTube</a>
+              <button type="button" class="btn btn-ghost expand-btn" aria-expanded="false" aria-controls="details-3">Technical details</button>
+            </div>
+            <div class="details" id="details-3">
+              <div>
+                <h4>How it works</h4>
+                <ul>
+                  <li>Reflected-light calibration with a color sensor.</li>
+                  <li>Motor rotation angle tracking.</li>
+                  <li>An expanding swing-search recovery routine to re-find the line after sharp 90-degree corners.</li>
+                </ul>
+                <h4>Tools</h4>
+                <ul>
+                  <li>LEGO Mindstorms EV3</li>
+                  <li>Microsoft MakeCode in both Blocks and JavaScript</li>
+                </ul>
+              </div>
+            </div>
+            <ul class="tags">
+              <li class="tag">LEGO EV3</li>
+              <li class="tag">Color sensor</li>
+              <li class="tag">MakeCode</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+              <a href="index.html" class="logo" aria-label="Vilayat Aliev, home">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><path class="shield" d="M16 2.5 4.5 6.8v8c0 7 4.6 12 11.5 14.7 6.9-2.7 11.5-7.7 11.5-14.7v-8z"/><path class="vee" d="M10.5 11.5 16 21.5l5.5-10"/><circle class="dot" cx="16" cy="8.6" r="1.3"/></svg>
+          <span class="logo-text">Vilayat <b>Aliev</b></span>
+        </a>
+        <p>Computer Science &amp; Cybersecurity Enthusiast &middot; ADA University</p>
+      <a class="social" href="https://github.com/FaZe200/FaZe200.github.io" target="_blank" rel="noopener noreferrer" aria-label="FaZe200 on GitHub">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      </a>
+      </div>
+
+      <nav class="footer-col" aria-label="Footer">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Connect</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h4>Demos &amp; social</h4>
+        <ul>
+          <li><a href="https://youtu.be/-w7dpwZGpj0?si=PI6vJREPgGpbqfk0" target="_blank" rel="noopener noreferrer">How Does Hardware Work? &#8599;</a></li>
+          <li><a href="https://youtu.be/BkBThtW97sE?si=xix9cMCi4rQZyXv1" target="_blank" rel="noopener noreferrer">Hour of Code &#8599;</a></li>
+          <li><a href="https://youtu.be/_Mrjxoz2H_4?si=ZwcmvsxG52_j7ph_" target="_blank" rel="noopener noreferrer">Autonomous Robotics &#8599;</a></li>
+          <li><a href="https://github.com/FaZe200/FaZe200.github.io" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Vilayat Aliev (@FaZe200). Built for SITE 1101.</p>
+      <button type="button" class="to-top" id="to-top">Back to Top <span aria-hidden="true">&uarr;</span></button>
+    </div>
+  </footer>
+</body>
+</html>
